@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Atividade_aula_8\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Atividade_aula_8\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio1\\Operacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Atividade_aula_8\\Exercicio1\\Operacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio4\\Retangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Atividade_aula_8\\Exercicio4\\Retangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio4\\Circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Atividade_aula_8\\Exercicio4\\Circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio4\\Forma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Atividade_aula_8\\Exercicio4\\Forma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio3\\CastingExemplo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Atividade_aula_8\\Exercicio3\\CastingExemplo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio2\\ConversorValores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Atividade_aula_8\\Exercicio2\\ConversorValores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio1\\Operacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Atividade_aula_8\\Exercicio1\\Operacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\.gitignore",
+              "RelativeDocumentMoniker": "Atividade_aula_8\\.gitignore",
+              "ToolTip": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\.gitignore",
+              "RelativeToolTip": "Atividade_aula_8\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-17T22:48:42.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Operacoes.cs",
+              "DocumentMoniker": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio1\\Operacoes.cs",
+              "RelativeDocumentMoniker": "Atividade_aula_8\\Exercicio1\\Operacoes.cs",
+              "ToolTip": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio1\\Operacoes.cs",
+              "RelativeToolTip": "Atividade_aula_8\\Exercicio1\\Operacoes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:04:48.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Program.cs",
+              "RelativeDocumentMoniker": "Atividade_aula_8\\Program.cs",
+              "ToolTip": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Program.cs",
+              "RelativeToolTip": "Atividade_aula_8\\Program.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAArwMIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T21:24:26.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Retangulo.cs",
+              "DocumentMoniker": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio4\\Retangulo.cs",
+              "RelativeDocumentMoniker": "Atividade_aula_8\\Exercicio4\\Retangulo.cs",
+              "ToolTip": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio4\\Retangulo.cs",
+              "RelativeToolTip": "Atividade_aula_8\\Exercicio4\\Retangulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T21:38:46.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Circulo.cs",
+              "DocumentMoniker": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio4\\Circulo.cs",
+              "RelativeDocumentMoniker": "Atividade_aula_8\\Exercicio4\\Circulo.cs",
+              "ToolTip": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio4\\Circulo.cs",
+              "RelativeToolTip": "Atividade_aula_8\\Exercicio4\\Circulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T21:39:15.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Forma.cs",
+              "DocumentMoniker": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio4\\Forma.cs",
+              "RelativeDocumentMoniker": "Atividade_aula_8\\Exercicio4\\Forma.cs",
+              "ToolTip": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio4\\Forma.cs",
+              "RelativeToolTip": "Atividade_aula_8\\Exercicio4\\Forma.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T21:38:18.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CastingExemplo.cs",
+              "DocumentMoniker": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio3\\CastingExemplo.cs",
+              "RelativeDocumentMoniker": "Atividade_aula_8\\Exercicio3\\CastingExemplo.cs",
+              "ToolTip": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio3\\CastingExemplo.cs",
+              "RelativeToolTip": "Atividade_aula_8\\Exercicio3\\CastingExemplo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T21:37:38.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConversorValores.cs",
+              "DocumentMoniker": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio2\\ConversorValores.cs",
+              "RelativeDocumentMoniker": "Atividade_aula_8\\Exercicio2\\ConversorValores.cs",
+              "ToolTip": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio2\\ConversorValores.cs",
+              "RelativeToolTip": "Atividade_aula_8\\Exercicio2\\ConversorValores.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T21:36:51.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Operacoes.cs",
+              "DocumentMoniker": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio1\\Operacoes.cs",
+              "RelativeDocumentMoniker": "Atividade_aula_8\\Exercicio1\\Operacoes.cs",
+              "ToolTip": "C:\\Users\\Samara\\Desktop\\puc\\TI\\Atividade_aula_8\\Atividade_aula_8\\Exercicio1\\Operacoes.cs",
+              "RelativeToolTip": "Atividade_aula_8\\Exercicio1\\Operacoes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T21:35:40.29Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 996,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
